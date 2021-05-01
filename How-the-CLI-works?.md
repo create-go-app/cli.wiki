@@ -12,14 +12,14 @@ So, basically the CLI contains three main parts:
 
 Frontend part will be generate using awesome tool [Vite.js](https://vitejs.dev/) under the hood. You can choose between: 
 
-| Name   | JavaScript | TypeScript | Link to source                                                                                                                                                                                               |
-| ------ | ---------- | ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Pure   | Yes        | Yes        | [`vanilla`](https://github.com/vitejs/vite/tree/main/packages/create-app/template-vanilla), [`vanilla-ts`](https://github.com/vitejs/vite/tree/main/packages/create-app/template-vanilla)                    |
-| React  | Yes        | Yes        | [`react`](https://github.com/vitejs/vite/tree/main/packages/create-app/template-react), [`react-ts`](https://github.com/vitejs/vite/tree/main/packages/create-app/template-react-ts)                         |
-| Preact | Yes        | Yes        | [`preact`](https://github.com/vitejs/vite/tree/main/packages/create-app/template-preact), [`preact-ts`](https://github.com/vitejs/vite/tree/main/packages/create-app/template-preact-ts)                     |
-| Vue.js | Yes        | Yes        | [`vue`](https://github.com/vitejs/vite/tree/main/packages/create-app/template-vue), [`vue-ts`](https://github.com/vitejs/vite/tree/main/packages/create-app/template-vue-ts)                                 |
-| Svelte | Yes        | Yes        | [`svelte`](https://github.com/vitejs/vite/tree/main/packages/create-app/template-svelte), [`svelte-ts`](https://github.com/vitejs/vite/tree/main/packages/create-app/template-svelte-ts)                     |
-| Lit    | Yes        | Yes        | [`lit-element`](https://github.com/vitejs/vite/tree/main/packages/create-app/template-lit-element), [`lit-element-ts`](https://github.com/vitejs/vite/tree/main/packages/create-app/template-lit-element-ts) |
+| Name           | JavaScript                                                                                         | TypeScript                                                                                               |
+| -------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- |
+| Pure (vanilla) | [`vanilla`](https://github.com/vitejs/vite/tree/main/packages/create-app/template-vanilla)         | [`vanilla-ts`](https://github.com/vitejs/vite/tree/main/packages/create-app/template-vanilla)            |
+| React          | [`react`](https://github.com/vitejs/vite/tree/main/packages/create-app/template-react)             | [`react-ts`](https://github.com/vitejs/vite/tree/main/packages/create-app/template-react-ts)             |
+| Preact         | [`preact`](https://github.com/vitejs/vite/tree/main/packages/create-app/template-preact)           | [`preact-ts`](https://github.com/vitejs/vite/tree/main/packages/create-app/template-preact-ts)           |
+| Vue.js         | [`vue`](https://github.com/vitejs/vite/tree/main/packages/create-app/template-vue)                 | [`vue-ts`](https://github.com/vitejs/vite/tree/main/packages/create-app/template-vue-ts)                 |
+| Svelte         | [`svelte`](https://github.com/vitejs/vite/tree/main/packages/create-app/template-svelte)           | [`svelte-ts`](https://github.com/vitejs/vite/tree/main/packages/create-app/template-svelte-ts)           |
+| Lit            | [`lit-element`](https://github.com/vitejs/vite/tree/main/packages/create-app/template-lit-element) | [`lit-element-ts`](https://github.com/vitejs/vite/tree/main/packages/create-app/template-lit-element-ts) |
 
 ## Deploy-ready Ansible roles
 
