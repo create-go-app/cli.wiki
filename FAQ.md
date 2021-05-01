@@ -16,7 +16,7 @@ Next, all you have to do is create a new server (or _droplet_), generate SSH key
 
 ## 📚 Errors in the process of project deployment 
 
-If you get error `Permission denied (publickey)` at the beginning, just add your private key to the `ssh-agent` with the following command:
+If you get error `Permission denied (publickey)` at the beginning, just add your private key (_which you previously created and specified when creating the droplet_) to the `ssh-agent` in your computer with the following command:
 
 ```console
 ssh-add -K ~/.ssh/id_rsa
