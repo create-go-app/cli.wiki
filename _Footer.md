@@ -1,3 +1,5 @@
+<br>
+
 ## Couldn't find the answer?
 
 Sometimes it happens, it's true... but don't get upset! 🙂
@@ -18,3 +20,5 @@ So, follow this checklist to ask a question that we can answer in the shortest p
 - If English is not your native language, please use online translator in advance (for example, [DeepL](https://www.deepl.com/translator) or [Google Translate](https://translate.google.com/)).
 - Demonstrate understanding to the Create Go App authors, because this is Open Source and not-for-profit product, and their support is not paid.
 - Be nice to the other members of our community.
+
+<br>
