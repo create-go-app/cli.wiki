@@ -25,7 +25,9 @@ Frontend part will be generate using awesome tool [Vite.js](https://vitejs.dev/)
 
 Note that the CLI does not do any transformations with this part of your project. That is, you have to write the frontend yourself from scratch, Create Go App only helps in organizing the structure and simplifies project generation.
 
-This will use the usual [Node.js](https://nodejs.org/en/) command `npm init @vitejs/app <FOLDER> -- --template <TEMPLATE>`. Therefore, you must make sure that you have Node.js version `12.x` or higher installed on your computer.
+This will use the usual [Node.js](https://nodejs.org/en/) command `npm init @vitejs/app <FOLDER> -- --template <TEMPLATE>`. 
+
+> Make sure that you have Node.js version `12.x` or higher installed on your computer.
 
 You can choose between: 
 
@@ -49,4 +51,6 @@ The CLI currently includes roles for:
 - Proxy server settings ([Traefik Proxy](https://doc.traefik.io/traefik/), [Nginx](https://nginx.org/));
 - Settings for creating a container with the backend part;
 
-As with the frontend, make sure you have [Ansible](https://www.ansible.com/) version `2.9` or higher and [Python](https://www.python.org/) `3.8` or higher installed to work successfully.
+> As with the frontend, make sure you have [Ansible](https://www.ansible.com/) version `2.9` or higher and [Python](https://www.python.org/) `3.8` or higher installed to work successfully.
+
+After filling out the inventory in the `hosts.ini` file and running the `cgapp deploy` command from the project root folder, the roles are analyzed and Ansible is called to do the rest of the work. Be patient, because this process can take anywhere from 30 seconds, depending on the performance of your remote server.
