@@ -8,10 +8,10 @@ So, basically the CLI contains three main parts:
 
 ## The backend part
 
-| Name                                              | Version   | Link to template                                      |
+| Name                                              | Version   | Link to Go template                                      |
 | ------------------------------------------------- | --------- | ----------------------------------------------------- |
-| [Fiber](https://github.com/gofiber/fiber) | `v2.8.0`  | [create-go-app/fiber-go-template](https://github.com/create-go-app/fiber-go-template)    |
-| [net/http](https://golang.org/pkg/net/http/)      | `v1.16.3` | [create-go-app/net_http-go-template](https://github.com/create-go-app/net_http-go-template) |
+| [Fiber](https://github.com/gofiber/fiber) | `v2.8.0`  | [`create-go-app/fiber-go-template`](https://github.com/create-go-app/fiber-go-template)    |
+| [net/http](https://golang.org/pkg/net/http/)      | `v1.16.3` | [`create-go-app/net_http-go-template`](https://github.com/create-go-app/net_http-go-template) |
 
 ## The frontend part
 
@@ -19,8 +19,8 @@ Frontend part will be generate using awesome tool [Vite.js](https://vitejs.dev/)
 
 You can choose between: 
 
-| Name           | Version | JavaScript                                                                                         | TypeScript                                                                                               |
-| -------------- | --- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- |
+| Name           | Version | Link to JavaScript template | Link to TypeScript template |
+| -------------- | ------- | --------------------------- | --------------------------- |
 | Pure (vanilla) | - | [`vanilla`](https://github.com/vitejs/vite/tree/main/packages/create-app/template-vanilla)         | [`vanilla-ts`](https://github.com/vitejs/vite/tree/main/packages/create-app/template-vanilla)            |
 | React          | `v17.0.0` | [`react`](https://github.com/vitejs/vite/tree/main/packages/create-app/template-react)             | [`react-ts`](https://github.com/vitejs/vite/tree/main/packages/create-app/template-react-ts)             |
 | Preact         | `v10.5.13` | [`preact`](https://github.com/vitejs/vite/tree/main/packages/create-app/template-preact)           | [`preact-ts`](https://github.com/vitejs/vite/tree/main/packages/create-app/template-preact-ts)           |
