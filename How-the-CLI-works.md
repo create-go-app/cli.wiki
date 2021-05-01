@@ -10,8 +10,8 @@ So, basically the CLI contains three main parts:
 
 | Name                                              | Version   | Link to template                                      |
 | ------------------------------------------------- | --------- | ----------------------------------------------------- |
-| [gofiber/fiber](https://github.com/gofiber/fiber) | `v2.8.0`  | https://github.com/create-go-app/fiber-go-template    |
-| [net/http](https://golang.org/pkg/net/http/)      | `v1.16.3` | https://github.com/create-go-app/net_http-go-template |
+| [Fiber](https://github.com/gofiber/fiber) | `v2.8.0`  | [create-go-app/fiber-go-template](https://github.com/create-go-app/fiber-go-template)    |
+| [net/http](https://golang.org/pkg/net/http/)      | `v1.16.3` | [create-go-app/net_http-go-template](https://github.com/create-go-app/net_http-go-template) |
 
 ## The frontend part
 
