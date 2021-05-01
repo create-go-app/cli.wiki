@@ -42,7 +42,7 @@ You can choose between:
 
 ## Deploy-ready Ansible roles
 
-The most interesting part, which contains several atomic Ansible roles, inventory and playbook for successful deployment your project to a remote server. All roles were created by the authors of [Create Go App](https://github.com/create-go-app) and verified by numerous test and production runs on real servers.
+The most interesting part, which contains several atomic Ansible roles, inventory and playbook for successful deployment your project to a remote server. All the necessary role files are stored in the binary itself and are copied in an instant, which is why the CLI is so fast! Roles were created by the authors of [Create Go App](https://github.com/create-go-app) and verified by numerous test and production runs on real servers.
 
 The CLI currently includes roles for: 
 
