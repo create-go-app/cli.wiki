@@ -13,7 +13,7 @@ The best way to ask a question is to create a new issue or a discussion in GitHu
 
 So, follow this checklist to ask a question that we can answer in the shortest possible time:
 
-- Try to search in the Create Go App CLI repository's issues section similar to yours.
+- Try to search similar question in the Create Go App CLI issues section.
 - If your question is about Ansible, Docker, Go, JavaScript, TypeScript, or else, try to search at StackOverflow first.
 - Please fully follow our template to create a new issue.
 - If English is not your native language, please use online translator in advance (for example, [DeepL](https://www.deepl.com/translator) or [Google Translate](https://translate.google.com/)).
