@@ -1,4 +1,4 @@
-If you think that Create Go App CLI is a "_black box_" that magically creates objects out of thin air. 
+Probably you think that Create Go App CLI is a "_black box_" that magically creates objects out of thin air. But that's not really true.
 
 So, basically the CLI contains three main parts:
 
@@ -8,9 +8,16 @@ So, basically the CLI contains three main parts:
 
 ## The backend part
 
+| Name                                              | Version   | Template                                              |
+| ------------------------------------------------- | --------- | ----------------------------------------------------- |
+| [gofiber/fiber](https://github.com/gofiber/fiber) | `v2.8.0`  | https://github.com/create-go-app/fiber-go-template    |
+| [net/http](https://golang.org/pkg/net/http/)      | `v1.16.3` | https://github.com/create-go-app/net_http-go-template |
+
 ## The frontend part
 
-Frontend part will be generate using awesome tool [Vite.js](https://vitejs.dev/) under the hood. You can choose between: 
+Frontend part will be generate using awesome tool [Vite.js](https://vitejs.dev/) under the hood. 
+
+You can choose between: 
 
 | Name           | JavaScript                                                                                         | TypeScript                                                                                               |
 | -------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- |
