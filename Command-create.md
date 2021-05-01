@@ -6,4 +6,6 @@ cgapp create
 
 ## 📺 Live preview
 
+<a href="https://recordit.co/OQAwkZBrjN" target="_blank"><img src="https://user-images.githubusercontent.com/11155743/116786267-56a6d800-aaa6-11eb-996b-87980422435d.jpg" alt="cgapp create" /></a>
+
 Link: https://recordit.co/OQAwkZBrjN
