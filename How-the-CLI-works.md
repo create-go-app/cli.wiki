@@ -40,6 +40,13 @@ You can choose between:
 
 ## Deploy-ready Ansible roles
 
-The most interesting part, which contains several atomic Ansible roles for successful deployment your project to a remote server. 
+The most interesting part, which contains several atomic Ansible roles, inventory and playbook for successful deployment your project to a remote server. All roles were created by the authors of [Create Go App](https://github.com/create-go-app) and verified by numerous test and production runs on real servers.
 
-As with the frontend, make sure you have [Ansible](https://www.ansible.com/) version `2.9` or higher and [Python](https://www.python.org/) `3.8` or higher installed for the roles to work successfully.
+The CLI currently includes roles for: 
+
+- Initial configuration of the remote server;
+- Docker settings to create containers;
+- Proxy server settings ([Traefik Proxy](https://doc.traefik.io/traefik/), [Nginx](https://nginx.org/));
+- Settings for creating a container with the backend part;
+
+As with the frontend, make sure you have [Ansible](https://www.ansible.com/) version `2.9` or higher and [Python](https://www.python.org/) `3.8` or higher installed to work successfully.
