@@ -20,7 +20,7 @@ Gopher face:
 
 | Logotype style | SVG | WebP | PNG | PNG@2x
 | --- | --- | --- | --- | --- |
-| <img src="/assets/images/cgapp_logo.svg" alt="cgapp logo" width="96px"/> | [Download](/assets/images/cgapp_logo.svg) | [Download](/assets/images/cgapp_logo.webp) | [Download](/assets/images/cgapp_logo.png), 256×132px | [Download](/assets/images/cgapp_logo@2x.png), 512×264px |
+| ![cgapp_logo](https://user-images.githubusercontent.com/11155743/116788105-76db9480-aab0-11eb-905d-d8a7919d7256.png) | [Download](/assets/images/cgapp_logo.svg) | [Download](/assets/images/cgapp_logo.webp) | [Download](https://user-images.githubusercontent.com/11155743/116788105-76db9480-aab0-11eb-905d-d8a7919d7256.png), 256×132px | [Download](https://user-images.githubusercontent.com/11155743/116788131-9f638e80-aab0-11eb-8722-4fe7aae784ca.png), 512×264px |
 
 ## License
 
