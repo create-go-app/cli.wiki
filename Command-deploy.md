@@ -12,6 +12,6 @@ cgapp deploy [OPTION]
 
 ## 📺 Live preview
 
-
+<a href="https://recordit.co/ishTf0Au1x" target="_blank"><img src="https://user-images.githubusercontent.com/11155743/116786857-a9ce5a00-aaa9-11eb-994f-2a0ff72e57b4.jpg" alt="cgapp deploy" /></a>
 
 Link: https://recordit.co/ishTf0Au1x
