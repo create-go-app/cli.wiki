@@ -1,4 +1,4 @@
-Probably you think that Create Go App CLI is a "_black box_" that magically creates objects out of thin air. But that's not really true.
+Probably you think that Create Go App CLI is a "_black box_" that magically creates objects out of thin air. But that's not really true. The whole project is built on UNIX principles that each element must have a clear function that it does well.
 
 So, basically the CLI contains three main parts, which we will describe in more detail below:
 
@@ -40,3 +40,6 @@ You can choose between:
 
 ## Deploy-ready Ansible roles
 
+The most interesting part, which contains several atomic Ansible roles for successful deployment your project to a remote server. 
+
+As with the frontend, make sure you have [Ansible](https://www.ansible.com/) version `2.9` or higher and [Python](https://www.python.org/) `3.8` or higher installed for the roles to work successfully.
