@@ -1,6 +1,6 @@
 CLI command for create a new project with the interactive console UI.
 
-```bash
+```console
 cgapp create
 ```
 
@@ -11,21 +11,24 @@ The structure of the created project will be as follows:
 ├── .editorconfig
 ├── .gitattributes
 ├── .gitignore
+├── hosts.ini     # <-- file with Ansible inventory variables
+├── playbook.yml  # <-- file with Ansible playbook
 ├── Makefile
-├── hosts.ini
-├── playbook.yml
-├── backend
+├── backend       # <-- folder with Go backend
 │   └── ...
-├── frontend
+├── frontend      # <-- folder with JS/TS frontend (if you choose)
 │   └── ...
-└── roles
+└── roles         # <-- folder with Ansible roles
     ├── backend
+    │   └── ...
     ├── docker
-    └── traefik # or nginx
+    │   └── ...
+    └── traefik   # or nginx
+        └── ...
 ```
 
 ## 📺 Live preview
 
-<a href="https://recordit.co/OQAwkZBrjN" target="_blank"><img src="https://user-images.githubusercontent.com/11155743/116786267-56a6d800-aaa6-11eb-996b-87980422435d.jpg" alt="cgapp create" /></a>
+<a href="https://recordit.co/OQAwkZBrjN" target="_blank"><img src="https://user-images.githubusercontent.com/11155743/116787503-0d0dbb80-aaad-11eb-9ef1-dce2df6f606c.jpg" alt="cgapp create" /></a>
 
 Link: https://recordit.co/OQAwkZBrjN
