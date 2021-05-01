@@ -14,6 +14,14 @@ We're strongly recommend to use Docker-ready (_pre-installed_) virtual servers f
 
 Next, all you have to do is create a new server (or _droplet_), generate SSH key to authenticate your computer to this remote server, fill in Ansible inventory file (`hosts.ini`) with your credentials and run the `cgapp deploy` command from the project root folder!
 
+## 📚 Errors in the process of project deployment 
+
+If you get error `Permission denied (publickey)` at the beginning, just add your private key to the ssh-agent with the following command:
+
+```console
+ssh-add -K ~/.ssh/id_rsa
+```
+
 ## 📚 Use custom Ansible roles
 
 If you want or need to use your own roles, you can do it quite easily. Just follow the consistent structure of your role as described in the [Ansible User Guide](https://docs.ansible.com/ansible/latest/user_guide/playbooks_reuse_roles.html), and make sure you do only three things:
