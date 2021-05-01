@@ -10,7 +10,7 @@ So, basically the CLI contains three main parts:
 
 The backend part is full-fledged prepared templates with popular Go web frameworks, which were created by the authors of [Create Go App](https://github.com/create-go-app) and placed in the project organization on GitHub.
 
-
+In the background, the usual `git clone <URL>` will happen, but followed by a cleanup of unnecessary folders so that you can start implementing your logic right away.
 
 You can choose between:
 
@@ -25,7 +25,7 @@ Frontend part will be generate using awesome tool [Vite.js](https://vitejs.dev/)
 
 Note that the CLI does not do any transformations with this part of your project. That is, you have to write the frontend yourself from scratch, Create Go App only helps in organizing the structure and simplifies project generation.
 
-This will use the usual Node.js command `npm init @vitejs/app <FOLDER> -- --template <TEMPLATE_NAME>`. Therefore, you must make sure that you have Node.js version `12.x` or higher installed on your computer.
+This will use the usual [Node.js](https://nodejs.org/en/) command `npm init @vitejs/app <FOLDER> -- --template <TEMPLATE>`. Therefore, you must make sure that you have Node.js version `12.x` or higher installed on your computer.
 
 You can choose between: 
 
