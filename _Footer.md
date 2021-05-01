@@ -3,13 +3,13 @@
 
 Sometimes it happens, it's true... but don't get upset! 🙂
 
-Frequent questions are a dynamically growing section, so write us your question and we'll try to answer it. If the question is interesting and/or repeated too often, we'll add it to a FAQ section (with reference to the author's issue).
+Wiki is a dynamically growing section, so write us your question and we'll try to answer it. If the question is interesting and/or repeated too often, we'll add it to a FAQ section (_with reference to the author's issue_).
 
-### Where can I ask my question?
+## Where can I ask my question?
 
 The best way to ask a question is to create a new issue or a discussion in GitHub repository.
 
-### How do I ask the right question?
+## How do I ask the right question?
 
 So, follow this checklist to ask a question that we can answer in the shortest possible time:
 
