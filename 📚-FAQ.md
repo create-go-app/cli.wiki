@@ -1,0 +1,29 @@
+## Instructions for deploy the project
+
+We're strongly recommend to use Docker-ready (_pre-installed_) virtual servers for easily deploy your project. All modern cloud platforms provide such presets out of the box. For example, at [DigitalOcean](https://m.do.co/c/b41859fa9b6e) you can found that droplet preset here:
+
+![do screenshot](https://user-images.githubusercontent.com/11155743/116597514-5be11700-a92e-11eb-986c-dad3e44bd8de.png)
+
+Next, all you have to do is create a new server (or _droplet_), generate SSH key to authenticate your computer to this remote server, fill in Ansible inventory file (`hosts.ini`) with your credentials and run the `cgapp deploy` command from the project root folder!
+
+## Use custom Ansible roles
+
+If you want or need to use your own roles, you can do it quite easily. Just follow the consistent structure of your role as described in the [Ansible User Guide](https://docs.ansible.com/ansible/latest/user_guide/playbooks_reuse_roles.html), and make sure you do only three things:
+
+1. Place the role in the `./roles` folder at the root of the project.
+2. Edit the `./playbook.yml` file, like this:
+
+```yaml
+# ...
+- name: Deploy the Create Go App project
+  hosts: cgapp_project
+
+  # ...
+  roles:
+    # ...other roles...
+    - { role: my_role, tags: [my_role, another_tag] }
+```
+
+3. Next, start the deployment process as usual with the `cgapp deploy` command.
+
+> 🔔 Note especially the order in which the roles are specified! Ansible will execute them by default in a strictly specified order (_from top to bottom_).
