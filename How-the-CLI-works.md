@@ -53,6 +53,6 @@ The CLI currently includes roles for:
 - Proxy server settings ([Traefik Proxy](https://doc.traefik.io/traefik/), [Nginx](https://nginx.org/));
 - Settings for creating a container with the backend part;
 
-> As with the frontend, make sure you have [Ansible](https://www.ansible.com/) version `2.9` or higher and [Python](https://www.python.org/) `3.8` or higher installed to work successfully.
+> Make sure you have [Ansible](https://www.ansible.com/) version `2.9` or higher and [Python](https://www.python.org/) `3.8` or higher installed to work successfully.
 
 After filling out the inventory in the `hosts.ini` file and running the `cgapp deploy` command from the project root folder, the roles are analyzed and Ansible is called to do the rest of the work. Be patient, because this process can take anywhere from 30 seconds, depending on the performance of your remote server.
