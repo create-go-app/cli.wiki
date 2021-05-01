@@ -4,7 +4,8 @@ Here we have tried to mark up everything you need to feel comfortable using this
 
 ## Table of contents
 
-- [Command `create`](https://github.com/create-go-app/cli/wiki/Command-create)
-- [Command `deploy`](https://github.com/create-go-app/cli/wiki/Command-deploy)
+- CLI commands:
+  - [`create`](https://github.com/create-go-app/cli/wiki/Command-create)
+  - [`deploy`](https://github.com/create-go-app/cli/wiki/Command-deploy)
 - [FAQ](https://github.com/create-go-app/cli/wiki/FAQ)
 - [Logo](https://github.com/create-go-app/cli/wiki/Logo)
