@@ -27,7 +27,7 @@ Note that the CLI does not do any transformations with this part of your project
 
 This will use the usual [Node.js](https://nodejs.org/en/) command `npm init @vitejs/app <FOLDER> -- --template <TEMPLATE>`. 
 
-> Make sure that you have Node.js version `12.x` or higher installed on your computer.
+> Make sure that you have Node.js version `12.x` or higher and npm `7.x` or higher installed on your computer.
 
 You can choose between: 
 
