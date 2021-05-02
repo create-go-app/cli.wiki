@@ -6,6 +6,10 @@ That's why we transferred all our experience to this project, which **we use our
 
 So, yes, this CLI gives you the ability to prepare everything you need to **start a new project** (as `create-react-app` for the React ecosystem does) and **deploy an existing project** to a remote server in configured Docker containers.
 
+## 📚 Docs for older CLI version
+
+If you are looking for documentation on an older CLI version (`v1.x.x`), it is now [here](https://github.com/create-go-app/cli/tree/v1).
+
 ## 📚 Instructions for deploy the project
 
 We're strongly recommend to use Docker-ready (_pre-installed_) virtual servers for easily deploy your project. All modern cloud platforms provide such presets out of the box. For example, at [DigitalOcean](https://m.do.co/c/b41859fa9b6e) you can found that droplet preset here:
