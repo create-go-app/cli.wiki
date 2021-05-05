@@ -16,7 +16,17 @@ Or you can use our pre-built isolated Docker container with pre-installed depend
 docker run --rm -it -v ${PWD}:${PWD} -w ${PWD} koddr/cgapp:latest [COMMAND]
 ```
 
-## In deploying the project 
+## In deploying the project
+
+At the beginning, you may encounter a message like this:
+
+```console
+The authenticity of host '<YOUR SERVER IP> (<YOUR SERVER IP>)' can't be established.
+ECDSA key fingerprint is SHA256:<HASH>.
+Are you sure you want to continue connecting (yes/no)?
+```
+
+Don't worry, this is a standard process if this is your first time accessing a remote server via SSH. Answer `yes` and the process will continue.
 
 If you get error `Permission denied (publickey)` at the beginning, just add your private key (_which you previously created and specified when creating the droplet_) to the `ssh-agent` in your computer with the following command:
 
