@@ -33,3 +33,5 @@ If you get error `Permission denied (publickey)` at the beginning, just add your
 ```console
 ssh-add -K ~/.ssh/id_rsa
 ```
+
+If the container with the backend does not start or starts with an error, check the `.env` file in the directory with the backend.
