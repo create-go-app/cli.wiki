@@ -18,6 +18,8 @@ docker run --rm -it -v ${PWD}:${PWD} -w ${PWD} koddr/cgapp:latest [COMMAND]
 
 ## In deploying the project
 
+**The authenticity of host can't be established.**
+
 At the beginning, you may encounter a message like this:
 
 ```console
@@ -28,10 +30,14 @@ Are you sure you want to continue connecting (yes/no)?
 
 Don't worry, this is a standard process if this is your first time accessing a remote server via SSH. Answer `yes` and the process will continue.
 
+**Permission denied (publickey)**
+
 If you get the error `Permission denied (publickey)` at the beginning, just add your private key (_which you previously created and specified when creating the droplet_) to the `ssh-agent` in your computer with the following command:
 
 ```console
 ssh-add -K ~/.ssh/id_rsa
 ```
 
-If the container with the backend does not start or starts with an error, check the `.env` file in the directory with the backend.
+**COPY failed: stat build/.env: file does not exist**
+
+If the container with the backend does not start or starts with an error `COPY failed: stat build/.env: file does not exist`, check the `.env` file in the directory with the backend.
