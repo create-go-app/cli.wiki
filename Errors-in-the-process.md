@@ -28,7 +28,7 @@ Are you sure you want to continue connecting (yes/no)?
 
 Don't worry, this is a standard process if this is your first time accessing a remote server via SSH. Answer `yes` and the process will continue.
 
-If you get error `Permission denied (publickey)` at the beginning, just add your private key (_which you previously created and specified when creating the droplet_) to the `ssh-agent` in your computer with the following command:
+If you get the error `Permission denied (publickey)` at the beginning, just add your private key (_which you previously created and specified when creating the droplet_) to the `ssh-agent` in your computer with the following command:
 
 ```console
 ssh-add -K ~/.ssh/id_rsa
