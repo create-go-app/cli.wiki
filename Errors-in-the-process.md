@@ -20,7 +20,7 @@ docker run --rm -it -v ${PWD}:${PWD} -w ${PWD} koddr/cgapp:latest [COMMAND]
 
 ## In deploying the project
 
-**The authenticity of host can't be established.**
+**The authenticity of host can't be established**
 
 At the beginning, you may encounter a message like this:
 
