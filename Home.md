@@ -14,4 +14,5 @@ Here we have tried to mark up everything you need to feel comfortable using this
 
 ## Useful links
 
+- [🎉 The Create Go App project has grown to v2, but is still easier, better, faster & stronger ](https://dev.to/koddr/the-create-go-app-project-has-grown-to-v2-but-is-still-easier-better-faster-stronger-575j)
 - [🗞 What's new and special in Create Go App CLI v1.7.0?](https://dev.to/koddr/what-s-new-and-special-in-create-go-app-cli-v1-7-0-m09)
