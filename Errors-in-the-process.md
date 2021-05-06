@@ -1,6 +1,6 @@
 ## In creating the project
 
-**Empty `./frontend` folder after `create` command**
+**Empty the frontend folder after create command**
 
 If you selected any frontend framework or library in the second step of the `cgapp create` command, but the `./frontend` folder is empty, then you have an older version of Node.js with version npm `6.x` or lower installed. 
 
