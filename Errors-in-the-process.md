@@ -15,7 +15,7 @@ npm install -g npm@latest
 Or you can use our pre-built isolated Docker container with pre-installed dependencies to leave your system untouched. To do so, run this command (you must have [Docker](https://www.docker.com/get-started) version `19.x` or higher installed):
 
 ```console
-docker run --rm -it -v ${PWD}:${PWD} -w ${PWD} koddr/cgapp:latest [COMMAND]
+docker run --rm -it -v ${PWD}:${PWD} -w ${PWD} koddr/cgapp:latest create
 ```
 
 ## In deploying the project
