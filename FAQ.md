@@ -45,7 +45,7 @@ If you want or need to use your own roles, you can do it quite easily. Just foll
 Sometimes even a few extra megabytes can give you a problem. With this command you can reduce the size of the binary file without losing CLI functionality:
 
 ```console
-CGO_ENABLED=0 go install -ldflags="-s -w" github.com/create-go-app/cli/cmd/cgapp@latest
+CGO_ENABLED=0 go install -ldflags="-s -w" github.com/create-go-app/cli/v2/cmd/cgapp@latest
 ```
 
 > 👋 By the way, if you install the CLI by Homebrew, you already have this optimization.
@@ -55,7 +55,11 @@ CGO_ENABLED=0 go install -ldflags="-s -w" github.com/create-go-app/cli/cmd/cgapp
 Found all available CLI versions on our [pkg.go.dev](https://pkg.go.dev/github.com/create-go-app/cli?tab=versions) page, choose any version you want and run this command, where `X.X.X` it's a needed version of the Create Go App CLI package:
 
 ```console
-go install github.com/create-go-app/cli/cmd/cgapp@vX.X.X
+# For v2:
+go install github.com/create-go-app/cli/v2/cmd/cgapp@vX.X.X
+
+# For v1:
+go install github.com/create-go-app/cli@vX.X.X
 ```
 
 > 🔔 Don't forget to rename binary after installation, according to the version you have installed! This must be done to avoid confusion with the latest version.
