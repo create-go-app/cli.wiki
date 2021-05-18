@@ -8,7 +8,7 @@ Here we have tried to mark up everything you need to feel comfortable using this
 - CLI commands:
   - [`cgapp create`](https://github.com/create-go-app/cli/wiki/Command-create)
   - [`cgapp deploy`](https://github.com/create-go-app/cli/wiki/Command-deploy)
-  - [Errors in the process](https://github.com/create-go-app/cli/wiki/Errors-in-the-process)
+- [Errors in the process](https://github.com/create-go-app/cli/wiki/Errors-in-the-process)
 - [Frequently asked questions](https://github.com/create-go-app/cli/wiki/FAQ)
 - [Logo](https://github.com/create-go-app/cli/wiki/Logo)
 
