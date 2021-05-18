@@ -8,7 +8,7 @@ cgapp deploy [OPTION]
 
 | Option | Description                                                                                            | Type      | Default | Required? |
 | ------ | ------------------------------------------------------------------------------------------------------ | --------- | ------- | --------- |
-| `-K`   | Prompt you to provide the remote user sudo password (_a standard Ansible `--ask-become-pass` option_). | `boolean` | `false` | No        |
+| `-k`   | Prompt you to provide the remote user sudo password (_a standard Ansible `--ask-become-pass` option_). | `boolean` | `false` | No        |
 
 ## 📺 Live preview
 
