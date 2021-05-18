@@ -1,8 +1,12 @@
 CLI command for create a new project with the interactive console UI.
 
 ```console
-cgapp create
+cgapp create [OPTION]
 ```
+
+| Option | Description                                              | Type   | Default | Required? |
+| ------ | -------------------------------------------------------- | ------ | ------- | --------- |
+| `-t`   | Enables to define custom backend and frontend templates. | `bool` | `false` | No        |
 
 The structure of the created project will be as follows:
 
