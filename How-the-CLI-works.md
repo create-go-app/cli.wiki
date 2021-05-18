@@ -18,8 +18,8 @@ You can choose between:
 
 | Name                                              | Version   | Link to Go template                                      |
 | ------------------------------------------------- | --------- | ----------------------------------------------------- |
-| [Fiber](https://github.com/gofiber/fiber) | `v2.8.0`  | [`create-go-app/fiber-go-template`](https://github.com/create-go-app/fiber-go-template)    |
-| [net/http](https://golang.org/pkg/net/http/)      | `v1.16.3` | [`create-go-app/net_http-go-template`](https://github.com/create-go-app/net_http-go-template) |
+| [Fiber](https://github.com/gofiber/fiber) | `v2.9.0`  | [`create-go-app/fiber-go-template`](https://github.com/create-go-app/fiber-go-template)    |
+| [net/http](https://golang.org/pkg/net/http/)      | `v1.16.4` | [`create-go-app/net_http-go-template`](https://github.com/create-go-app/net_http-go-template) |
 
 ## The frontend part
 
