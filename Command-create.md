@@ -10,7 +10,9 @@ cgapp create [OPTION]
 
 When starting with the `-t` option, you will be prompted to enter the repository addresses for the backend and frontend parts of the project. 
 
-> Note that you do not need to enter a protocol like `http://` or `https://`, only the address itself. For example, `github.com/user/my-backend` (any public `git` repositories are supported).
+> Note that you do not need to enter a protocol like `http://` or `https://`, only the address itself. Any public `git` repositories are supported! 
+>
+> For example, `github.com/user/my-backend` or `bitbucket.org/user/my-frontend`.
 
 The structure of the created project will be as follows:
 
