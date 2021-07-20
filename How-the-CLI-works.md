@@ -27,7 +27,7 @@ Frontend part will be generate using awesome tool [Vite.js](https://vitejs.dev/)
 
 Note that the CLI does not do any transformations with this part of your project. That is, you have to write the frontend yourself from scratch, Create Go App only helps in organizing the structure and simplifies project generation.
 
-This will use the usual [Node.js](https://nodejs.org/en/) command `npm init @vitejs/app <FOLDER> -- --template <TEMPLATE>`. 
+This will use the usual [Node.js](https://nodejs.org/en/) command `npm init vite@latest <FOLDER> -- --template <TEMPLATE>`. 
 
 > Make sure that you have Node.js version `12.x` or higher and npm `7.x` or higher installed on your computer.
 
