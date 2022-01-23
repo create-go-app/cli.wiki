@@ -42,6 +42,8 @@ You can choose between:
 | Svelte         | `v3.37.0` | [`svelte`](https://github.com/vitejs/vite/tree/main/packages/create-app/template-svelte)           | [`svelte-ts`](https://github.com/vitejs/vite/tree/main/packages/create-app/template-svelte-ts)           |
 | Lit            | `v2.4.0` | [`lit-element`](https://github.com/vitejs/vite/tree/main/packages/create-app/template-lit-element) | [`lit-element-ts`](https://github.com/vitejs/vite/tree/main/packages/create-app/template-lit-element-ts) |
 
+And the latest Next.js and Nuxt 3 frontend parts will be generated using the [create-next-app](https://nextjs.org/docs/api-reference/create-next-app) and [nuxi](https://v3.nuxtjs.org/getting-started/installation) utilities.
+
 ## Deploy-ready Ansible roles
 
 The most interesting part, which contains several atomic Ansible roles, inventory, and playbook for successful deployment of your project to a remote server. All the necessary role files are stored in the binary itself and are copied instantly, which is why the CLI is so fast! Roles were created by the authors of [Create Go App](https://github.com/create-go-app) and verified by numerous test and production runs on real servers.
