@@ -40,7 +40,7 @@ You can choose between:
 | Preact         | `latest` | [`preact`](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-preact)           | [`preact-ts`](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-preact-ts)           |
 | Vue.js         | `latest` | [`vue`](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-vue)                 | [`vue-ts`](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-vue-ts)                 |
 | Svelte         | `latest` | [`svelte`](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-svelte)           | [`svelte-ts`](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-svelte-ts)           |
-| Lit            | `latest` | [`lit-element`](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-lit-element) | [`lit-element-ts`](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-lit-element-ts) |
+| Lit            | `latest` | [`lit`](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-lit) | [`lit-ts`](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-lit-ts) |
 
 And the latest Next.js and Nuxt 3 frontend parts will be generated using the [create-next-app](https://nextjs.org/docs/api-reference/create-next-app) and [nuxi](https://v3.nuxtjs.org/getting-started/installation) utilities.
 
