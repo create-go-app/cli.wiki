@@ -1,8 +1,8 @@
-Official logo was created by [Vic Shóstak](https://shostak.dev) in [Figma](https://figma.com/).
+The official logo was created by [Vic Shóstak](https://github.com/koddr) in [Figma](https://figma.com/).
 
 The idea for the Create Go App logo was to show, that the project belongs to the **Go ecosystem**. Therefore, the official Golang colors (for the gradient) and lines repeating the Go logo were chosen.
 
-![logo preview](https://user-images.githubusercontent.com/11155743/116787885-6aa30780-aaaf-11eb-8165-574a6bc3371a.jpg)
+![Logo preview](https://user-images.githubusercontent.com/11155743/116787885-6aa30780-aaaf-11eb-8165-574a6bc3371a.jpg)
 
 ## Colors
 
@@ -20,7 +20,7 @@ Gopher face:
 
 | Logotype style | SVG | WebP | PNG | PNG@2x
 | --- | --- | --- | --- | --- |
-| ![cgapp_logo](https://user-images.githubusercontent.com/11155743/116788105-76db9480-aab0-11eb-905d-d8a7919d7256.png) | [Download](https://raw.githubusercontent.com/create-go-app/cli/master/.github/images/cgapp_logo.svg) | [Download](https://raw.githubusercontent.com/create-go-app/cli/master/.github/images/cgapp_logo.webp) | [Download](https://raw.githubusercontent.com/create-go-app/cli/master/.github/images/cgapp_logo.png), 256×132px | [Download](https://raw.githubusercontent.com/create-go-app/cli/master/.github/images/cgapp_logo%402x.png), 512×264px |
+| ![cgapp_logo](https://user-images.githubusercontent.com/11155743/116788105-76db9480-aab0-11eb-905d-d8a7919d7256.png) | [Download](https://raw.githubusercontent.com/create-go-app/cli/main/.github/images/cgapp_logo.svg) | [Download](https://raw.githubusercontent.com/create-go-app/cli/main/.github/images/cgapp_logo.webp) | [Download](https://raw.githubusercontent.com/create-go-app/cli/main/.github/images/cgapp_logo.png), 256×132px | [Download](https://raw.githubusercontent.com/create-go-app/cli/main/.github/images/cgapp_logo%402x.png), 512×264px |
 
 ## License
 
