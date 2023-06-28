@@ -55,6 +55,9 @@ CGO_ENABLED=0 go install -ldflags="-s -w" github.com/create-go-app/cli/v2/cmd/cg
 Found all available CLI versions on our [pkg.go.dev](https://pkg.go.dev/github.com/create-go-app/cli?tab=versions) page, choose any version you want and run this command, where `X.X.X` it's a needed version of the Create Go App CLI package:
 
 ```console
+# For v4:
+go install github.com/create-go-app/cli/v4/cmd/cgapp@v4.X.X
+
 # For v3:
 go install github.com/create-go-app/cli/v3/cmd/cgapp@v3.X.X
 
