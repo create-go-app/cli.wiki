@@ -35,12 +35,12 @@ You can choose between:
 
 | Name           | Version | Link to JavaScript template | Link to TypeScript template |
 | -------------- | ------- | --------------------------- | --------------------------- |
-| Pure (vanilla) | - | [`vanilla`](https://github.com/vitejs/vite/tree/main/packages/create-app/template-vanilla)         | [`vanilla-ts`](https://github.com/vitejs/vite/tree/main/packages/create-app/template-vanilla)            |
-| React          | `v17.0.0` | [`react`](https://github.com/vitejs/vite/tree/main/packages/create-app/template-react)             | [`react-ts`](https://github.com/vitejs/vite/tree/main/packages/create-app/template-react-ts)             |
-| Preact         | `v10.5.13` | [`preact`](https://github.com/vitejs/vite/tree/main/packages/create-app/template-preact)           | [`preact-ts`](https://github.com/vitejs/vite/tree/main/packages/create-app/template-preact-ts)           |
-| Vue.js         | `v3.0.5` | [`vue`](https://github.com/vitejs/vite/tree/main/packages/create-app/template-vue)                 | [`vue-ts`](https://github.com/vitejs/vite/tree/main/packages/create-app/template-vue-ts)                 |
-| Svelte         | `v3.37.0` | [`svelte`](https://github.com/vitejs/vite/tree/main/packages/create-app/template-svelte)           | [`svelte-ts`](https://github.com/vitejs/vite/tree/main/packages/create-app/template-svelte-ts)           |
-| Lit            | `v2.4.0` | [`lit-element`](https://github.com/vitejs/vite/tree/main/packages/create-app/template-lit-element) | [`lit-element-ts`](https://github.com/vitejs/vite/tree/main/packages/create-app/template-lit-element-ts) |
+| Pure (vanilla) | - | [`vanilla`](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-vanilla)         | [`vanilla-ts`](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-vanilla)            |
+| React          | `latest` | [`react`](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react)             | [`react-ts`](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts)             |
+| Preact         | `latest` | [`preact`](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-preact)           | [`preact-ts`](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-preact-ts)           |
+| Vue.js         | `latest` | [`vue`](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-vue)                 | [`vue-ts`](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-vue-ts)                 |
+| Svelte         | `latest` | [`svelte`](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-svelte)           | [`svelte-ts`](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-svelte-ts)           |
+| Lit            | `latest` | [`lit-element`](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-lit-element) | [`lit-element-ts`](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-lit-element-ts) |
 
 And the latest Next.js and Nuxt 3 frontend parts will be generated using the [create-next-app](https://nextjs.org/docs/api-reference/create-next-app) and [nuxi](https://v3.nuxtjs.org/getting-started/installation) utilities.
 
