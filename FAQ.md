@@ -6,9 +6,9 @@ That's why we transferred all our experience to this project, which **we use our
 
 So, yes, this CLI gives you the ability to prepare everything you need to **start a new project** (as `create-react-app` for the React ecosystem does) and **deploy an existing project** to a remote server in configured Docker containers.
 
-### Docs for older CLI version
+### Docs and code for the older CLI version
 
-If you are looking for documentation or code for an older CLI version, it is here:
+If you are looking for documentation or code for the older CLI version, it is here:
 
 - [`cgapp v1`](https://github.com/create-go-app/cli/tree/v1)
 - [`cgapp v2`](https://github.com/create-go-app/cli/tree/v2)
