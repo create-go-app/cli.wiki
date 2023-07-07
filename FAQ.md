@@ -41,7 +41,7 @@ If you want or need to use your own roles, you can do it quite easily. Just foll
     - { role: my_role, tags: [my_role, another_tag] }
 ```
 
-3. Next, start the deployment process as usual with the `cgapp deploy` command.
+3. Next, start the deployment process as usual with the `cgapp -deploy -config [path]` command.
 
 > 🔔 Note especially the order in which the roles are specified! Ansible will execute them by default in a strictly specified order (_from top to bottom_).
 
