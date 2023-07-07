@@ -21,7 +21,7 @@ We're strongly recommended to use Docker-ready (_pre-installed_) virtual servers
 
 ![do screenshot](https://user-images.githubusercontent.com/11155743/116597514-5be11700-a92e-11eb-986c-dad3e44bd8de.png)
 
-Next, all you have to do is create a new server (or _droplet_), generate SSH key to authenticate your computer to this remote server, fill in Ansible inventory file (`hosts.ini`) with your credentials and run the `cgapp -deploy -config [path]` command from the project root folder!
+Next, all you have to do is create a new server (or _droplet_), generate SSH key to authenticate your computer to this remote server, fill in Ansible inventory file (`hosts.ini`) with your credentials and run the `cgapp -deploy` command from the project root folder!
 
 ### Use custom Ansible roles
 
@@ -41,7 +41,7 @@ If you want or need to use your own roles, you can do it quite easily. Just foll
     - { role: my_role, tags: [my_role, another_tag] }
 ```
 
-3. Next, start the deployment process as usual with the `cgapp -deploy -config [path]` command.
+3. Next, start the deployment process as usual with the `cgapp -deploy` command.
 
 > 🔔 Note especially the order in which the roles are specified! Ansible will execute them by default in a strictly specified order (_from top to bottom_).
 
